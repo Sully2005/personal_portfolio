@@ -17,7 +17,7 @@
   --border-active: #ffffff;
   
   --text-main: #ffffff;
-  --text-muted: #8e8e93;
+  --text-muted: #acacb2;
   --text-subtle: #55555a;
   
   /* Exact David Reina Sunset Orange */
@@ -28,7 +28,7 @@
   --font-sans: 'Untitled Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 
-  --max-w: 860px;
+  --max-w: 940px;
   --max-w-wide: 1040px;
 }
 
@@ -57,7 +57,7 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background: var(--bg);
+  background: radial-gradient(ellipse at 75% 0%, #211712 0, transparent 32rem), var(--bg);
   color: var(--text-main);
   line-height: 1.7;
 }
@@ -117,7 +117,8 @@ a:hover {
 .site-nav {
   border-bottom: 1px solid var(--border);
   padding: 1.5rem 0;
-  background: var(--bg);
+  background: rgb(12 12 12 / 92%);
+  backdrop-filter: blur(16px);
   position: sticky;
   top: 0;
   z-index: 100;
@@ -150,7 +151,7 @@ a:hover {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.75rem;
+  gap: 1.4rem;
   list-style: none;
 }
 
@@ -166,6 +167,8 @@ a:hover {
 }
 
 .nav-link.active {
+  box-shadow: 0 2px var(--accent-orange);
+  padding-bottom: .4rem;
   color: var(--accent-orange);
   font-weight: 500;
 }
@@ -208,7 +211,8 @@ a:hover {
 }
 
 .about-content h1 {
-  font-size: 1.85rem;
+  font-size: clamp(1.85rem, 4vw, 2.45rem);
+  letter-spacing: -.045em;
   margin-bottom: 0.5rem;
 }
 
@@ -272,7 +276,8 @@ a:hover {
 }
 
 .page-intro h1 {
-  font-size: 1.85rem;
+  font-size: clamp(1.85rem, 4vw, 2.45rem);
+  letter-spacing: -.045em;
   margin-bottom: 0.5rem;
 }
 
@@ -451,7 +456,8 @@ a:hover {
 }
 
 .detail-title {
-  font-size: 1.85rem;
+  font-size: clamp(1.85rem, 4vw, 2.45rem);
+  letter-spacing: -.045em;
   font-weight: 600;
   margin-bottom: 0.5rem;
 }
@@ -575,13 +581,6 @@ a:hover {
 /* ==========================================================================
    EXPERIENCE (EDITORIAL CONVERSATIONAL TIMELINE)
    ========================================================================== */
-.exp-group {
-  display: flex;
-  flex-direction: column;
-  gap: 3.5rem;
-  margin-bottom: 4rem;
-}
-
 .exp-item {
   display: grid;
   grid-template-columns: 200px 1fr;
@@ -867,54 +866,89 @@ a:hover {
 }
 
 /* Work history and role pages */
+.photo-img, .project-card-item, .resume-sheet, .gallery img, .gallery video {
+  border-radius: 14px;
+  overflow: hidden;
+}
+.contact-entry { padding-bottom: 1.25rem; border-bottom: 1px solid var(--border-light); }
+:focus-visible { outline: 2px solid var(--accent-orange); outline-offset: 4px; }
 .timeline {
+  --inset: 1.35rem;
+  display: grid;
+  gap: 1rem;
   margin-left: 6px;
-  border-left: 1px solid var(--border-light);
-  padding-left: 1.6rem;
+  padding-left: var(--inset);
+  position: relative;
+}
+.timeline::before {
+  content: "";
+  position: absolute;
+  inset: 2.2rem auto 0 0;
+  width: 1px;
+  background: linear-gradient(var(--accent-orange), var(--border-light) 75%, transparent);
 }
 .timeline details {
   position: relative;
-  border-bottom: 1px solid var(--border);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
   scroll-margin-top: 6rem;
+  transition: border-color .2s, background .2s;
+}
+.timeline details:hover, .timeline details[open] {
+  border-color: var(--accent-orange-border);
+  background: var(--bg-surface-hover);
 }
 .timeline summary {
   cursor: pointer;
   list-style: none;
-  padding: 1.4rem 2rem 1.4rem 0;
+  padding: 1.25rem 3.5rem 1.25rem 1.35rem;
+  align-items: center;
+  border-radius: inherit;
 }
 .timeline summary::-webkit-details-marker { display: none; }
 .timeline summary::before {
   content: "";
   position: absolute;
-  top: 1.8rem;
-  left: calc(-1.6rem - 6px);
+  top: 1.9rem;
+  left: calc(-1 * var(--inset) - 6px);
   width: 11px;
   height: 11px;
   border: 2px solid var(--accent-orange);
   border-radius: 50%;
   background: var(--bg);
 }
-.timeline details[open] summary::before,
-.timeline summary:hover::before { background: var(--accent-orange); }
-.timeline summary::after {
-  content: "+";
-  position: absolute;
-  top: 1.15rem;
-  right: 0;
-  font-size: 1.5rem;
-  color: var(--accent-orange);
+.timeline details[open] summary::before {
+  background: var(--accent-orange);
+  box-shadow: 0 0 0 5px var(--accent-orange-dim);
 }
-.timeline details[open] summary::after { content: "−"; }
+.timeline summary::after {
+  content: "";
+  position: absolute;
+  top: 1.5rem;
+  right: 1.2rem;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: linear-gradient(currentColor,currentColor) center/12px 1.5px no-repeat,
+              linear-gradient(currentColor,currentColor) center/1.5px 12px no-repeat,
+              var(--accent-orange-dim);
+  color: var(--accent-orange);
+  transition: transform .2s;
+}
+.timeline details[open] summary::after { transform: rotate(45deg); }
 .timeline .exp-title, .timeline .exp-company, figcaption strong {
   display: block;
-  margin: 0 0 .25rem;
+  margin: 0;
 }
+.timeline .exp-company { color: #ff8956; }
 .exp-time, .exp-time .exp-location, figcaption { color: #aaa; }
-.overview { padding: 0 0 1.6rem calc(200px + 2.5rem); }
+.overview { padding: 0 2rem 1.35rem calc(200px + 3.85rem); }
 .overview p, .education p { margin-bottom: .65rem; }
 .education, .gallery { margin: 2rem 0 4rem; }
 .role h1 { margin-top: 1.5rem; }
-.resource { margin: 1rem 0 2.5rem; }
+main > .exp-narrative { max-width: 75ch; margin-bottom: 1rem; color: #bebec2; }
+.gallery-title { margin-top: 2.5rem; }
 .gallery-title { font-size: 1.3rem; }
 .gallery {
   display: grid;
@@ -937,7 +971,11 @@ a:hover {
 figcaption { margin-top: .85rem; font-size: .92rem; line-height: 1.6; }
 figcaption strong { color: var(--text-main); font-size: 1rem; }
 @media (max-width: 768px) {
-  .overview { padding-left: 0; }
+  .overview { padding-inline: 1rem; }
+  .timeline summary { padding-inline: 1rem 3.4rem; }
+  .timeline summary::after { right: .75rem; top: 1rem; }
+  .timeline { --inset: 1rem; }
+  .timeline .exp-time { font-size: .74rem; }
   .gallery { grid-template-columns: 1fr; }
   .exp-time .exp-location { display: inline; margin-left: .5rem; }
 }
