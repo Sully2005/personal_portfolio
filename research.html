@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <script data-goatcounter="https://sahmadmu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yankai Group — Muhammad Suleman Ahmad</title>
+  <meta name="description" content="Yankai Group — I studied how much a vision transformer forgets as it learns new tasks.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-section="experience.html">
+
+  <!-- NAVIGATION -->
+  <nav class="site-nav">
+    <div class="container nav-flex">
+      <a href="index.html" class="nav-brand">
+        <span class="brand-dot"></span>
+        Muhammad Suleman Ahmad
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">About</a></li>
+        <li><a href="experience.html" class="nav-link active">Experience</a></li>
+        <li><a href="projects.html" class="nav-link">Other Projects</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
+      </ul>
+
+      <button class="mobile-btn" aria-label="Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- EXPERIENCE CONTENT -->
+  <main class="container">
+    <header class="page-intro role">
+      <a class="text-link" href="experience.html#research">&larr; Experience</a>
+      <h1>Yankai Group</h1>
+      <p>Research Assistant · Sep 2025 – Apr 2026 · Vancouver, BC</p>
+    </header>
+    <p class="exp-narrative">I studied how much a vision transformer forgets as it learns new tasks. I built a reproducible benchmark in Python and Hugging Face to compare fine-tuning methods across four image classification datasets. After each training stage, I measured accuracy on earlier tasks, checked the results for anomalies and helped write up our findings.</p>
+    <a class="text-link resource" href="https://arxiv.org/abs/2603.09684">Read the paper &rarr;</a>
+    <section aria-label="Publication">
+        <div class="detail-header">
+          <h2 class="detail-title">On Catastrophic Forgetting in Low-Rank Decomposition-Based PEFT</h2>
+          <div class="detail-tools">Research Paper &bull; arXiv: 2603.09684 &bull; Vision Transformers (ViT) &bull; LoRA
+            &bull; PiSSA &bull; LoRETTA &bull; WeGeFT</div>
+        </div>
+
+
+        <div style="margin: 2rem 0; border: 1px solid var(--border); background: var(--bg-surface); overflow: hidden;">
+          <img src="assets/projects/paper_preview.png" alt="On Catastrophic Forgetting in Low-Rank PEFT Paper"
+            style="width: 100%; max-height: 520px; object-fit: contain; background: #111; display: block;">
+        </div>
+
+        <div class="detail-content">
+          <p>
+            <em>Muhammad Ahmad, Jingjing Zheng, Yankai Cao (University of British Columbia).</em><br><br>
+            Developed in collaboration with a PhD student, this research paper investigates catastrophic forgetting in
+            low-rank decomposition-based Parameter-Efficient Fine-Tuning (PEFT) methods under continual learning
+            settings. It explores how constraining model updates to low-dimensional subspaces influences task
+            interference and knowledge retention across sequential computer vision tasks.
+          </p>
+
+          <div class="project-section-block">
+            <div class="project-section-label">Methodology &amp; Experimental Setup</div>
+            <ul class="clean-list">
+              <li><strong>Model Architecture:</strong> Utilizes Vision Transformers (ViT-Base and ViT-Large) pretrained
+                on ImageNet-1K as the base backbones.</li>
+              <li><strong>Fine-Tuning Framework:</strong> Evaluates Full Fine-Tuning against four PEFT strategies: LoRA,
+                PiSSA, LoRETTA, and WeGeFT implemented via Hugging Face.</li>
+              <li><strong>Execution &amp; Automation:</strong> Evaluated across sequential vision tasks (CUB-200-2011,
+                EuroSAT, Intel Image Classification, and Sports Image Classification) using automated Python and Bash
+                execution pipelines.</li>
+              <li><strong>Evaluation Metrics:</strong> Assesses performance via Chaudhry's average forgetting metric,
+                per-task accuracy, and final average accuracy across sequential tasks.</li>
+            </ul>
+          </div>
+
+          <div class="project-section-block">
+            <div class="project-section-label">Key Findings</div>
+            <ul class="clean-list">
+              <li><strong>Matrix Rank Trade-offs:</strong> Standard LoRA exhibits higher forgetting at small ranks due
+                to forced shared directions, whereas higher ranks steadily decrease forgetting.</li>
+              <li><strong>Principal Subspace Interference:</strong> PiSSA causes significant forgetting at low ranks by
+                directly updating the principal singular vectors encoding shared representations.</li>
+              <li><strong>Structural Alignment &amp; Tensor Benefits:</strong> Structurally aligned methods (WeGeFT) and
+                tensor-train decompositions (LoRETTA) minimize forgetting with minimal parameter budgets.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="detail-footer-links">
+          <a href="https://arxiv.org/abs/2603.09684" target="_blank" rel="noopener noreferrer" class="text-link">Read
+            Paper on arXiv &rarr;</a>
+        </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div class="footer-links-clean">
+        <a href="https://github.com/Sully2005" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/sulemanahmad2005" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:ahmadsuleman726@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

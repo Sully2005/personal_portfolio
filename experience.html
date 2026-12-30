@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Experience — Muhammad Suleman Ahmad</title>
   <meta name="description"
-    content="Professional experience and research of Muhammad Suleman Ahmad: Stryker, UBC AgroBot, Yankai Group, and University of British Columbia.">
+    content="Professional experience and research of Muhammad Suleman Ahmad: UBC HackerFab, Stryker, UBC AgroBot, Yankai Group, and University of British Columbia.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -24,7 +24,7 @@
       <ul class="nav-links">
         <li><a href="index.html" class="nav-link">About</a></li>
         <li><a href="experience.html" class="nav-link active">Experience</a></li>
-        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="projects.html" class="nav-link">Other Projects</a></li>
         <li><a href="contact.html" class="nav-link">Contact</a></li>
         <li><a href="resume.html" class="nav-link">Resume</a></li>
       </ul>
@@ -43,84 +43,55 @@
   <main class="container">
     <div class="page-intro">
       <h1>Experience &amp; Leadership</h1>
-      <p>Industry engineering, student team leadership, and academic research.</p>
+      <p>Expand a role to explore the work and its gallery.</p>
     </div>
-
-    <div class="exp-group">
-
-      <!-- STRYKER -->
-      <article class="exp-item">
-        <div class="exp-time">
-          May 2026 &ndash; Present
-          <span class="exp-location">Burnaby, BC</span>
+    <section class="timeline" aria-label="Work history">
+      <details id="hackerfab">
+        <summary class="exp-item">
+          <span class="exp-time">Sep 2026 – Present<span class="exp-location">Vancouver, BC</span></span>
+          <span><strong class="exp-title">Electrical Team Member</strong><span class="exp-company">UBC HackerFab</span></span>
+        </summary>
+        <div class="overview">
+          <p class="exp-narrative">I work on temperature control for a tube furnace and on measuring thin films during sputtering.</p>
+          <a class="text-link" href="hackerfab.html">View work and gallery &rarr;</a>
         </div>
-        <div>
-          <h2 class="exp-title">Embedded Software Test Engineer</h2>
-          <div class="exp-company">Stryker</div>
-          <p class="exp-narrative">
-            Currently, I am on an 8-month Co-op working as an Embedded Software Test Engineer at Stryker. Here, I focus
-            on automating the functional testing of their light source as well as their camera control units. I am
-            contributing to a C#-based Automation Cart framework that has significantly cut down on manual testing time
-            while expanding our overall test coverage. To keep our pipelines running smoothly, I also wrote Python and
-            Bash scripts that automatically execute our nightly integration tests and manage the formatting and
-            uploading of validation reports. On the hardware side, I get hands-on with oscilloscopes and function
-            generators to run electrical verification tests.
-          </p>
+      </details>
+      <details id="stryker">
+        <summary class="exp-item">
+          <span class="exp-time">May 2026 – Present<span class="exp-location">Burnaby, BC</span></span>
+          <span><strong class="exp-title">Embedded Software Test Engineer</strong><span class="exp-company">Stryker</span></span>
+        </summary>
+        <div class="overview">
+          <p class="exp-narrative">I automate hardware tests for camera control units and light sources.</p>
+          <a class="text-link" href="stryker.html">View work and gallery &rarr;</a>
         </div>
-      </article>
-
-      <!-- UBC AGROBOT -->
-      <article class="exp-item">
-        <div class="exp-time">
-          Sep 2025 &ndash; Present
-          <span class="exp-location">Vancouver, BC</span>
+      </details>
+      <details id="agrobot">
+        <summary class="exp-item">
+          <span class="exp-time">Sep 2025 – Present<span class="exp-location">Vancouver, BC</span></span>
+          <span><strong class="exp-title">Applied AI Team Co-Lead</strong><span class="exp-company">UBC AgroBot</span></span>
+        </summary>
+        <div class="overview">
+          <p class="exp-narrative">I co-lead a 10-person team developing computer vision for an autonomous agricultural rover.</p>
+          <a class="text-link" href="agrobot.html">View work and gallery &rarr;</a>
         </div>
-        <div>
-          <h2 class="exp-title">Applied AI Team Co-Lead</h2>
-          <div class="exp-company">UBC AgroBot</div>
-          <p class="exp-narrative">
-            As the Applied AI Team Co-Lead at UBC Agrobot, I manage a 10-person engineering team focused on building
-            end-to-end machine learning pipelines for an autonomous rover. My main priority is directing the development
-            of our computer vision suite. We build and deploy models for object detection, image classification, and
-            semantic segmentation, which allows the robotic rover to perceive its environment and analyze crops in
-            real-time.
-          </p>
+      </details>
+      <details id="research">
+        <summary class="exp-item">
+          <span class="exp-time">Sep 2025 – Apr 2026<span class="exp-location">Vancouver, BC</span></span>
+          <span><strong class="exp-title">Research Assistant</strong><span class="exp-company">Yankai Group</span></span>
+        </summary>
+        <div class="overview">
+          <p class="exp-narrative">I studied how much a vision transformer forgets as it learns new tasks.</p>
+          <a class="text-link" href="research.html">View work and paper &rarr;</a>
         </div>
-      </article>
-
-      <!-- YANKAI GROUP -->
-      <article class="exp-item">
-        <div class="exp-time">
-          Sep 2025 &ndash; Apr 2026
-          <span class="exp-location">Vancouver, BC</span>
-        </div>
-        <div>
-          <h2 class="exp-title">Research Assistant</h2>
-          <div class="exp-company">Yankai Group</div>
-          <p class="exp-narrative">
-            During my time as a Research Assistant with the Yankai Group, I conducted experimental research focused on
-            large language models. I specifically tested parameter-efficient fine-tuning methods, like LoRA and PISSA,
-            on a Vision transformer to measure how much it "forgot" when sequentially being trained on visual data from
-            distinct domains. To evaluate this, I built a reproducible benchmarking pipeline using Python and Hugging
-            Face. I then analyzed all the experimental data for statistical consistency and anomalies, helping in
-            writing the paper that is linked on my project page.
-          </p>
-        </div>
-      </article>
-
-      <!-- EDUCATION -->
-      <article class="exp-item">
-        <div class="exp-time">
-          Expected 2029
-          <span class="exp-location">Vancouver, BC</span>
-        </div>
-        <div>
-          <h2 class="exp-title">Bachelor of Applied Science in Electrical Engineering</h2>
-          <div class="exp-company">University of British Columbia &bull; <span>Cumulative GPA: 3.85</span></div>
-        </div>
-      </article>
-
-    </div>
+      </details>
+    </section>
+    <section class="education">
+      <h2 class="exp-title">Education</h2>
+      <p>University of British Columbia · BASc in Electrical Engineering</p>
+      <p class="exp-time">Expected 2029 · Vancouver, BC · Cumulative GPA 3.85</p>
+    </section>
   </main>
 
   <!-- FOOTER -->

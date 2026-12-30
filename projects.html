@@ -5,9 +5,9 @@
   <script data-goatcounter="https://sahmadmu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects — Muhammad Ahmad</title>
+  <title>Other Projects — Muhammad Ahmad</title>
   <meta name="description"
-    content="Engineering projects and research by Muhammad Ahmad: Reflow Oven Controller, Field-Tracking RC Car, FPGA Logic Analyzer, and PEFT Continual Learning Paper.">
+    content="Engineering projects by Muhammad Ahmad: Reflow Oven Controller, Field-Tracking RC Car, and FPGA Logic Analyzer.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -24,7 +24,7 @@
       <ul class="nav-links">
         <li><a href="index.html" class="nav-link">About</a></li>
         <li><a href="experience.html" class="nav-link">Experience</a></li>
-        <li><a href="projects.html" class="nav-link active">Projects</a></li>
+        <li><a href="projects.html" class="nav-link active">Other Projects</a></li>
         <li><a href="contact.html" class="nav-link">Contact</a></li>
         <li><a href="resume.html" class="nav-link">Resume</a></li>
       </ul>
@@ -47,8 +47,8 @@
          ======================================================================= -->
     <div id="projectsGridView">
       <div class="page-intro">
-        <h1>Projects &amp; Research</h1>
-        <p>A selection of embedded systems, digital logic architectures, and machine learning research.</p>
+        <h1>Other Projects</h1>
+        <p>A selection of embedded systems and digital logic projects.</p>
       </div>
 
       <div class="projects-grid">
@@ -98,24 +98,8 @@
           </div>
         </article>
 
-        <!-- CARD 4: PEFT RESEARCH PAPER -->
-        <article class="project-card-item" data-project="peft-paper">
-          <div class="card-img-box">
-            <img src="assets/projects/paper_preview.png" alt="PEFT Research Paper">
-          </div>
-          <div class="card-content">
-            <div class="card-tag">Research &bull; arXiv: 2603.09684 &bull; PyTorch</div>
-            <h2 class="card-title">Continual Learning in PEFT</h2>
-            <div class="card-arrow">
-              <span>View Case Study</span>
-              <span>&rarr;</span>
-            </div>
-          </div>
-        </article>
-
       </div>
     </div>
-
 
     <!-- =======================================================================
          SECTION 2: EXPANDED SUBMENU VIEWS (ONE PER PROJECT)
@@ -129,7 +113,7 @@
         <div class="submenu-nav-bar">
           <button class="back-btn" data-back>&larr; Back to all projects</button>
           <div class="submenu-pager">
-            <button class="pager-link" data-switch="peft-paper">&larr; Prev</button>
+            <button class="pager-link" data-switch="logic-analyzer">&larr; Prev</button>
             <button class="pager-link" data-switch="rc-car">Next &rarr;</button>
           </div>
         </div>
@@ -200,7 +184,6 @@
             class="text-link">GitHub Repository &rarr;</a>
         </div>
       </article>
-
 
       <!-- =====================================================================
            SUBMENU 2: FIELD-TRACKING RC CAR
@@ -287,7 +270,6 @@
         </div>
       </article>
 
-
       <!-- =====================================================================
            SUBMENU 3: MULTI-PROTOCOL FPGA LOGIC ANALYZER
            ===================================================================== -->
@@ -296,7 +278,7 @@
           <button class="back-btn" data-back>&larr; Back to all projects</button>
           <div class="submenu-pager">
             <button class="pager-link" data-switch="rc-car">&larr; Prev</button>
-            <button class="pager-link" data-switch="peft-paper">Next &rarr;</button>
+            <button class="pager-link" data-switch="reflow-oven">Next &rarr;</button>
           </div>
         </div>
 
@@ -357,74 +339,6 @@
             class="text-link">GitHub Repository &rarr;</a>
           <a href="https://drive.google.com/file/d/1lQQxxBwxy-uvV-SoaFCaxJ9CTW2vschI/view?usp=sharing" target="_blank"
             rel="noopener noreferrer" class="text-link">Open Video on Google Drive &rarr;</a>
-        </div>
-      </article>
-
-
-      <!-- =====================================================================
-           SUBMENU 4: PEFT RESEARCH PAPER
-           ===================================================================== -->
-      <article class="project-submenu-view" id="view-peft-paper">
-        <div class="submenu-nav-bar">
-          <button class="back-btn" data-back>&larr; Back to all projects</button>
-          <div class="submenu-pager">
-            <button class="pager-link" data-switch="logic-analyzer">&larr; Prev</button>
-            <button class="pager-link" data-switch="reflow-oven">Next &rarr;</button>
-          </div>
-        </div>
-
-        <div class="detail-header">
-          <h1 class="detail-title">On Catastrophic Forgetting in Low-Rank Decomposition-Based PEFT</h1>
-          <div class="detail-tools">Research Paper &bull; arXiv: 2603.09684 &bull; Vision Transformers (ViT) &bull; LoRA
-            &bull; PiSSA &bull; LoRETTA &bull; WeGeFT</div>
-        </div>
-
-        <!-- MEDIA DISPLAY (PAPER COVER PREVIEW - USER'S DARK IMAGE) -->
-        <div style="margin: 2rem 0; border: 1px solid var(--border); background: var(--bg-surface); overflow: hidden;">
-          <img src="assets/projects/paper_preview.png" alt="On Catastrophic Forgetting in Low-Rank PEFT Paper"
-            style="width: 100%; max-height: 520px; object-fit: contain; background: #111; display: block;">
-        </div>
-
-        <div class="detail-content">
-          <p>
-            <em>Muhammad Ahmad, Jingjing Zheng, Yankai Cao (University of British Columbia).</em><br><br>
-            Developed in collaboration with a PhD student, this research paper investigates catastrophic forgetting in
-            low-rank decomposition-based Parameter-Efficient Fine-Tuning (PEFT) methods under continual learning
-            settings. It explores how constraining model updates to low-dimensional subspaces influences task
-            interference and knowledge retention across sequential computer vision tasks.
-          </p>
-
-          <div class="project-section-block">
-            <div class="project-section-label">Methodology &amp; Experimental Setup</div>
-            <ul class="clean-list">
-              <li><strong>Model Architecture:</strong> Utilizes Vision Transformers (ViT-Base and ViT-Large) pretrained
-                on ImageNet-1K as the base backbones.</li>
-              <li><strong>Fine-Tuning Framework:</strong> Evaluates Full Fine-Tuning against four PEFT strategies: LoRA,
-                PiSSA, LoRETTA, and WeGeFT implemented via Hugging Face.</li>
-              <li><strong>Execution &amp; Automation:</strong> Evaluated across sequential vision tasks (CUB-200-2011,
-                EuroSAT, Intel Image Classification, and Sports Image Classification) using automated Python and Bash
-                execution pipelines.</li>
-              <li><strong>Evaluation Metrics:</strong> Assesses performance via Chaudhry's average forgetting metric,
-                per-task accuracy, and final average accuracy across sequential tasks.</li>
-            </ul>
-          </div>
-
-          <div class="project-section-block">
-            <div class="project-section-label">Key Findings</div>
-            <ul class="clean-list">
-              <li><strong>Matrix Rank Trade-offs:</strong> Standard LoRA exhibits higher forgetting at small ranks due
-                to forced shared directions, whereas higher ranks steadily decrease forgetting.</li>
-              <li><strong>Principal Subspace Interference:</strong> PiSSA causes significant forgetting at low ranks by
-                directly updating the principal singular vectors encoding shared representations.</li>
-              <li><strong>Structural Alignment &amp; Tensor Benefits:</strong> Structurally aligned methods (WeGeFT) and
-                tensor-train decompositions (LoRETTA) minimize forgetting with minimal parameter budgets.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="detail-footer-links">
-          <a href="https://arxiv.org/abs/2603.09684" target="_blank" rel="noopener noreferrer" class="text-link">Read
-            Paper on arXiv &rarr;</a>
         </div>
       </article>
 

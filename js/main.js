@@ -5,6 +5,12 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   initNavigation();
+  if (location.hash === '#peft-paper' && document.getElementById('projectsGridView')) {
+    location.replace('research.html');
+    return;
+  }
+  const role = document.getElementById(location.hash.slice(1));
+  if (role?.matches('.timeline details')) role.open = true;
   initProjectsSubmenu();
   initContactForm();
 });
@@ -29,7 +35,7 @@ function initNavigation() {
   }
 
   // Active Link Highlighting
-  const currentPath = window.location.pathname.split('/').pop() || 'index.html';
+  const currentPath = document.body.dataset.section || window.location.pathname.split('/').pop() || 'index.html';
   const links = document.querySelectorAll('.nav-link');
   
   links.forEach(link => {

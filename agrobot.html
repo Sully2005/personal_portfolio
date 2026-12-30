@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <script data-goatcounter="https://sahmadmu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UBC AgroBot — Muhammad Suleman Ahmad</title>
+  <meta name="description" content="UBC AgroBot — I co-lead a 10-person team developing computer vision for an autonomous agricultural rover.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-section="experience.html">
+
+  <!-- NAVIGATION -->
+  <nav class="site-nav">
+    <div class="container nav-flex">
+      <a href="index.html" class="nav-brand">
+        <span class="brand-dot"></span>
+        Muhammad Suleman Ahmad
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">About</a></li>
+        <li><a href="experience.html" class="nav-link active">Experience</a></li>
+        <li><a href="projects.html" class="nav-link">Other Projects</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="resume.html" class="nav-link">Resume</a></li>
+      </ul>
+
+      <button class="mobile-btn" aria-label="Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- EXPERIENCE CONTENT -->
+  <main class="container">
+    <header class="page-intro role">
+      <a class="text-link" href="experience.html#agrobot">&larr; Experience</a>
+      <h1>UBC AgroBot</h1>
+      <p>Applied AI Team Co-Lead · Sep 2025 – Present · Vancouver, BC</p>
+    </header>
+    <p class="exp-narrative">I co-lead a 10-person team developing computer vision for an autonomous agricultural rover. I built a ROS 2 and Gazebo environment to test our models before deploying them on the rover. I added strawberry, orange and apple plants and connected a YOLO detector to the simulated camera. For navigation, I trained a segmentation model to identify the path between crop rows.</p>
+    <a class="text-link resource" href="https://ubcagrobot.com/">Visit UBC AgroBot &rarr;</a>
+    <h2 class="gallery-title">Project gallery</h2>
+    <div class="gallery">
+      <figure>
+        <video controls playsinline preload="none" aria-label="Rover simulation" poster="assets/experience/rover.jpg" src="assets/experience/rover.mp4"></video>
+        <figcaption><strong>Rover simulation</strong>Gazebo shows the rover moving through the field alongside the detector’s camera view.</figcaption>
+      </figure>
+      <figure>
+        <a href="assets/experience/gazebo.webp"><img loading="lazy" src="assets/experience/gazebo.webp" alt="Object detection — open full image"></a>
+        <figcaption><strong>Object detection</strong>The boxes show predictions from the YOLO proof of concept in the simulated field.</figcaption>
+      </figure>
+      <figure>
+        <a href="assets/experience/path-mask.webp"><img loading="lazy" src="assets/experience/path-mask.webp" alt="Path segmentation — open full image"></a>
+        <figcaption><strong>Path segmentation</strong>The predicted mask on the right separates the path from the grass in the camera image on the left.</figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <div class="footer-links-clean">
+        <a href="https://github.com/Sully2005" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/sulemanahmad2005" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:ahmadsuleman726@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

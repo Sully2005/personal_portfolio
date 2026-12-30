@@ -865,3 +865,79 @@ a:hover {
     display: block;
   }
 }
+
+/* Work history and role pages */
+.timeline {
+  margin-left: 6px;
+  border-left: 1px solid var(--border-light);
+  padding-left: 1.6rem;
+}
+.timeline details {
+  position: relative;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 6rem;
+}
+.timeline summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 1.4rem 2rem 1.4rem 0;
+}
+.timeline summary::-webkit-details-marker { display: none; }
+.timeline summary::before {
+  content: "";
+  position: absolute;
+  top: 1.8rem;
+  left: calc(-1.6rem - 6px);
+  width: 11px;
+  height: 11px;
+  border: 2px solid var(--accent-orange);
+  border-radius: 50%;
+  background: var(--bg);
+}
+.timeline details[open] summary::before,
+.timeline summary:hover::before { background: var(--accent-orange); }
+.timeline summary::after {
+  content: "+";
+  position: absolute;
+  top: 1.15rem;
+  right: 0;
+  font-size: 1.5rem;
+  color: var(--accent-orange);
+}
+.timeline details[open] summary::after { content: "−"; }
+.timeline .exp-title, .timeline .exp-company, figcaption strong {
+  display: block;
+  margin: 0 0 .25rem;
+}
+.exp-time, .exp-time .exp-location, figcaption { color: #aaa; }
+.overview { padding: 0 0 1.6rem calc(200px + 2.5rem); }
+.overview p, .education p { margin-bottom: .65rem; }
+.education, .gallery { margin: 2rem 0 4rem; }
+.role h1 { margin-top: 1.5rem; }
+.resource { margin: 1rem 0 2.5rem; }
+.gallery-title { font-size: 1.3rem; }
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 2rem 1.25rem;
+}
+.gallery figure:first-child:nth-last-child(3) { grid-column: 1 / -1; }
+.gallery img, .gallery video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: contain;
+  border: 1px solid var(--border-light);
+  background: var(--bg-surface);
+}
+.gallery img:hover { border-color: var(--accent-orange); }
+.gallery .portrait img, .gallery .portrait video {
+  aspect-ratio: 4/5;
+}
+figcaption { margin-top: .85rem; font-size: .92rem; line-height: 1.6; }
+figcaption strong { color: var(--text-main); font-size: 1rem; }
+@media (max-width: 768px) {
+  .overview { padding-left: 0; }
+  .gallery { grid-template-columns: 1fr; }
+  .exp-time .exp-location { display: inline; margin-left: .5rem; }
+}
